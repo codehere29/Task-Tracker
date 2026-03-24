@@ -1,73 +1,84 @@
-# React + TypeScript + Vite
+# 🚀 Multi-View Project Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern frontend project management interface built with **React + TypeScript + Tailwind CSS**, designed to handle complex UI interactions with high performance and zero reliance on external UI or drag-and-drop libraries.
 
-Currently, two official plugins are available:
+🔗 **Live Demo:** <your-vercel-link>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* 📌 **Kanban Board View**
 
-## Expanding the ESLint configuration
+  * Drag and drop tasks across columns to update status
+  * Custom-built drag-and-drop (no libraries)
+  * Visual feedback with placeholders and smooth transitions
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+* 📋 **List View with Virtual Scrolling**
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+  * Handles 500+ tasks efficiently
+  * Custom virtual scrolling implementation
+  * Sorting by title, priority, and due date
+  * Inline status updates
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+* 📊 **Timeline (Gantt) View**
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+  * Visualize tasks across the current month
+  * Dynamic task bars based on start and due dates
+  * Today indicator for real-time context
+
+* 👥 **Live Collaboration Simulation**
+
+  * Simulated users interacting with tasks
+  * Avatar stacking and animated transitions
+
+* 🔍 **Advanced Filtering**
+
+  * Filter by status, priority, assignee, and date range
+  * URL-synced filters for shareable state
+
+---
+
+## 🧠 Key Highlights
+
+* Fully **custom drag-and-drop system** built from scratch
+* **Virtual scrolling** implemented without external libraries
+* Single shared state across multiple views (no re-fetching)
+* Responsive design for desktop and tablet
+* Clean, minimal UI with focus on usability and performance
+
+---
+
+## 🧪 Interaction Tip
+
+👉 You can drag any task card between columns in the **Kanban view** to update its status in real time.
+
+---
+
+## 🛠️ Tech Stack
+
+* React (with TypeScript)
+* Tailwind CSS
+* Zustand / Context API (based on your implementation)
+
+---
+
+## ⚙️ Setup Instructions
+
+```bash
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+For production build:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm run build
+npm run preview
 ```
+
+---
+
+## 📌 Notes
+
+This project focuses on building core frontend functionality from scratch, including drag-and-drop and virtual scrolling, to demonstrate strong fundamentals in UI architecture, performance optimization, and state management.
